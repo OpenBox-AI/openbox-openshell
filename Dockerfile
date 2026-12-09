@@ -9,7 +9,7 @@
 #
 # Base images are pinned by digest; Dependabot proposes updates.
 
-FROM rust:1.95.0-bookworm@sha256:6258907abe69656e41cd992e0b705cdcfabcbbe3db374f92ed2d47121282d4a1 AS build
+FROM rust:1.100.0-bookworm@sha256:75d26c23c24cc6ea1cdabf0714a6bff8fd7bf3248716043fd7ae86dac7f41b94 AS build
 # The toolchain file asks for editor components the build does not need.
 ENV RUSTUP_TOOLCHAIN=1.95.0
 WORKDIR /src
